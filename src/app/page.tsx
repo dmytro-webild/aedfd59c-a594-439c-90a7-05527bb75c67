@@ -70,7 +70,7 @@ export default function LandingPage() {
       ]}
       buttons={[
         {
-          text: "View Inventory",          href: "#products"},
+          text: "Find Your Perfect Car",          href: "#products"},
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/abstract-store-with-futuristic-concept-architecture_23-2150861920.jpg"
       imageAlt="Luxury car showroom display"
