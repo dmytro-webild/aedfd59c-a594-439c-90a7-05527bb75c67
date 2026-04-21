@@ -104,7 +104,7 @@ export default function LandingPage() {
           href: "#products",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/abstract-store-with-futuristic-concept-architecture_23-2150861920.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/abstract-store-with-futuristic-concept-architecture_23-2150861920.jpg?_wi=1"
       imageAlt="Luxury car showroom display"
       avatars={[
         {
@@ -145,7 +145,7 @@ export default function LandingPage() {
           price: "$48,000",
           rating: 5,
           reviewCount: "12",
-          imageSrc: "http://img.b2bpic.net/free-photo/car-salesman-with-tablet_23-2148130723.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/car-salesman-with-tablet_23-2148130723.jpg?_wi=1",
         },
         {
           id: "2",
@@ -154,7 +154,7 @@ export default function LandingPage() {
           price: "$55,000",
           rating: 5,
           reviewCount: "24",
-          imageSrc: "http://img.b2bpic.net/free-photo/family-with-baby-girl-choosing-car-car-salon_1303-26835.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/family-with-baby-girl-choosing-car-car-salon_1303-26835.jpg?_wi=1",
         },
         {
           id: "3",
@@ -216,7 +216,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/lady-car-salon-woman-buying-car-elegant-woman-brown-suit_1157-45046.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/abstract-store-with-futuristic-concept-architecture_23-2150861920.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/abstract-store-with-futuristic-concept-architecture_23-2150861920.jpg?_wi=2",
           imageAlt: "red luxury sedan parked city street",
         },
         {
@@ -231,7 +231,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/modern-empty-room_23-2150528574.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/car-salesman-with-tablet_23-2148130723.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/car-salesman-with-tablet_23-2148130723.jpg?_wi=2",
           imageAlt: "red luxury sedan parked city street",
         },
         {
@@ -246,7 +246,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/stylish-elegant-couple-car-salon_1157-22603.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/family-with-baby-girl-choosing-car-car-salon_1303-26835.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/family-with-baby-girl-choosing-car-car-salon_1303-26835.jpg?_wi=2",
           imageAlt: "red luxury sedan parked city street",
         },
       ]}
